@@ -1,5 +1,9 @@
 <div align="center">
 
+<a href="https://obsidianrift.net">
+  <img src="https://obsidianrift.net/assets/primary_logo_horizontal_transparent_dark.png" alt="Obsidian Rift Studios" width="560">
+</a>
+
 # Obsidian Rift Studios Community
 
 ### Forged in Code. Built to Perform.
